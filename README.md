@@ -11,15 +11,9 @@ Waterloo campus.
 
 [Play Deadline Dash](https://ripliquid.github.io/Deadline-Dash/)
 
-## Features
+## Gameplay
 
-- Branching narrative with multiple decision paths
-- Five possible endings
-- Player state tracking
-- Time and energy management
-- Dynamic story outcomes based on previous decisions
-- Custom responsive CSS interface
-- Replayable story structure
+Choose how to search for the missing USB across the University of Waterloo campus. Your choices spend time and energy, uncover clues, and change which of five endings you can reach.
 
 ## Technologies
 
@@ -28,22 +22,6 @@ Waterloo campus.
 - HTML
 - CSS
 - JavaScript
-
-## Game Mechanics
-
-The story tracks several player variables:
-
-- Energy
-- Remaining time
-- Clues discovered
-- Kindness
-- USB recovery
-- Cloud backup
-- Coffee
-- Snacks
-
-Earlier decisions can change the options and outcomes available later
-in the story.
 
 ## Running Locally
 
